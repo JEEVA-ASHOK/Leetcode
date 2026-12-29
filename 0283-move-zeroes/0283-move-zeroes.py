@@ -1,5 +1,5 @@
 class Solution:
-    def moveZeroes(self, nums: list[int]) -> None:
+    def moveZeroes(self, nums):
         i=0
 
         for j in range(len(nums)):
